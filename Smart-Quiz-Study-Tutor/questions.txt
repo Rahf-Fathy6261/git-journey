@@ -1,0 +1,6 @@
+Which data type stores whole numbers in Java?|String|double|int|boolean|C|int holds whole numbers such as 5, 0 or -3. double is for decimals and String is for text.
+What is the index of the first element in an array?|1|0|-1|10|B|Java arrays start counting at 0, so the first element is array[0].
+Which keyword makes a class inherit from another class?|implements|extends|inherits|super|B|A subclass extends its parent class, for example: class Student extends User.
+What does the keyword new do?|Deletes an object|Creates a new object|Prints text|Ends a loop|B|new creates (instantiates) an object in memory, for example: new Quiz(...).
+Which symbol ends a statement in Java?|:|.|,|;|D|Every Java statement ends with a semicolon ;
+What is variable in programming?|A named place that stores a value|An error|A command that always print text|A type of class|A|a variable stores any valu
