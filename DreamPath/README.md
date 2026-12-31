@@ -2,7 +2,22 @@
 
 > Group project for WIA2010 Human Computer Interaction, Universiti Malaya. My part: built the **Ask Dreamy** chatbot and designed the **leaderboard** page. Main code by Wong Yik Sheng.
 
-A bilingual (English & Bahasa Malaysia) career exploration web app for Malaysian secondary school students aged 13–17 (Nebula tier). Built with Next.js App Router, React 19, TypeScript, Tailwind CSS v4, Zustand, Zod, and Supabase.
+A bilingual (English and Bahasa Malaysia) career exploration web app for Malaysian secondary school students aged 13 to 17. Students take a short personality and subject quiz, get matched to one of 10 high-demand Malaysian careers, and then practise for it through lessons, quizzes and branching workplace scenarios. XP, a virtual salary and a leaderboard show their progress, and Dreamy, a 3D mascot, guides them and answers questions.
+
+**Live site:** https://dream-path-lime.vercel.app. Press **Try Demo Student** on the first page to look around without making an account.
+
+WIA2010 Human-Computer Interaction, group O2G2, lecturer Dr. Nazean Jomhari. Team of 11, all of whom ran test sessions as evaluators: Yik Sheng (leader), Nabila, Orin, Rahf, Bima, Jun Yu, Fittri, Fan, Azzam, Vito and Tian Yuhang.
+
+## Changes made after usability testing
+
+From 19 to 22 December 2026, 22 secondary school students did 10 tasks in moderated sessions, some face to face and the rest online with Dr. Nazean's permission. 93% of the 219 attempts succeeded (204), and the SUS mean was 68.0, exactly average (grade C). We changed only what the results pointed to:
+
+- **"Study" became "Lessons" and "Read a lesson",** and the quiz button reads "Take the quiz" in full (T04, T07).
+- **"Simulation" became "Workplace scenarios"** everywhere, with a "Start scenario" button (T08).
+- **Read Aloud fixed and made bigger.** It picks the most natural voice on the device and shows a message when there is none (T08).
+- **Resume builder removed.** T09 and T10 had two of the three lowest success rates (82% and 86%), and the PDF could not be saved on iPad. It was removed with Dr. Nazean's agreement.
+- **A hide button on Dreamy that asks first,** because evaluators saw him cover content and draw wrong clicks.
+- **Dreamy's guide on first sign-in.** 8 short steps in 3 parts (Get started, Practise, Make it yours) walk through the site. It can be skipped or replayed from Settings, and has an optional recorded voice made with [ElevenLabs](https://elevenlabs.io) (T02 and hints across all tasks).
 
 ## Setup
 
